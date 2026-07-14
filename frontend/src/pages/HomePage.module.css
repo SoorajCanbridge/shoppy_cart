@@ -1,0 +1,34 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.hero {
+  max-width: 36rem;
+}
+
+.eyebrow {
+  color: var(--color-accent);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.title {
+  font-size: clamp(1.85rem, 4vw, 2.6rem);
+  margin-bottom: 0.55rem;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  color: var(--color-ink-muted);
+  font-size: 1.05rem;
+}
+
+.empty {
+  color: var(--color-ink-muted);
+  padding: 2rem 0;
+}
